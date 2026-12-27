@@ -7,7 +7,7 @@
 
 **A Cisco Packet Tracer study of campus traffic, queue behaviour, and exploratory machine-learning analysis.**
 
-![Packet Tracer](https://img.shields.io/badge/Lab-Cisco%20Packet%20Tracer-0B7285?style=flat-square) ![Python](https://img.shields.io/badge/Analysis-Python%20%7C%20scikit--learn-C49A45?style=flat-square)
+<img src="assets/badge-packet-tracer.svg" alt="Lab: Cisco Packet Tracer" height="28"> <img src="assets/badge-python.svg" alt="Analysis: Python and scikit-learn" height="28">
 
 </div>
 
@@ -26,7 +26,7 @@
 | `analysis/` | Python machine-learning analysis script |
 | `results/` | Exported metrics, predictions, charts, and supplemental figures |
 | `reports/` | Validation, quality-assurance, and supporting reports |
-| `assets/` | Animated project illustration and topology SVG |
+| `assets/` | Animated project illustration, local badges, and topology SVG |
 
 ## Start here
 
@@ -42,7 +42,7 @@ From the repository root:
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
+# Windows: .venv\\Scripts\\activate
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 python analysis/ML_Analysis.py
