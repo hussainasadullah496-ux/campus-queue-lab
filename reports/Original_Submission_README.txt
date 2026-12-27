@@ -1,0 +1,2 @@
+PHASE 11 REVIEW PACKAGE
+Run python ML_Analysis.py with numpy, pandas, matplotlib and scikit-learn. Audited with scikit-learn 1.8.0. The six-row input remains provisional; computational reproduction is not validation of the experimental assignments. Evidence folder contains selected original screenshots. EXP-04 baseline unresolved; exact times and PDU settings not independently confirmed. Original plan used ns-3 and classification; implemented study uses Packet Tracer regression. No further experiments performed.

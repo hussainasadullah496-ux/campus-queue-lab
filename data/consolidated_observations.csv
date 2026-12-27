@@ -1,0 +1,7 @@
+experiment,interval_s,nominal_load_kbps,load_ratio,queue_initial_packets,queue_midpoint_packets,queue_final_packets,reported_output_drops,evidence_status
+EXP-01,2,24.576,0.384,0,0,0,0,Prior consolidated summary; mapping not re-audited
+EXP-02,1,49.152,0.768,0,0,0,0,Prior consolidated summary; mapping not re-audited
+EXP-03,0.8,61.44,0.96,0,0,0,0,Prior consolidated summary; mapping not re-audited
+EXP-04,0.5,98.304,1.536,,36,92,0,Mid/final CLI verified; baseline missing; planned load and nominal time not verified
+EXP-05,0.2,245.76,3.84,0,139,282,0,CLI screenshots checked; nominal times and settings inherited
+EXP-06,0.1,491.52,7.68,0,285,384,198,CLI screenshots checked; nominal times and settings inherited
